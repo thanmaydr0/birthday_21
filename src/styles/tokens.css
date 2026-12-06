@@ -1,0 +1,63 @@
+:root {
+  /* Core celestial palette */
+  --color-midnight: #0a0614;
+  --color-deep-plum: #1b1030;
+  --color-indigo: #2a1b5c;
+  --color-rose-gold: #e8a0a8;
+  --color-blush: #f7cfd3;
+  --color-champagne: #f6e3c5;
+  --color-warm-gold: #f2c879;
+  --color-aurora-magenta: #ff5fa2;
+  --color-soft-lavender: #b9a6ff;
+
+  /* Surfaces & ink */
+  --surface-glass: rgba(27, 16, 48, 0.56);
+  --surface-glass-strong: rgba(20, 12, 36, 0.78);
+  --border-glass: rgba(246, 227, 197, 0.16);
+  --border-glass-highlight: rgba(242, 200, 121, 0.36);
+  --ink-primary: #fbf6ee;
+  --ink-secondary: #ddd3e8;
+  --ink-muted: #a79ab8;
+
+  /* Runtime chapter mood variables (swappable per chapter) */
+  --mood-bg-start: #0a0614;
+  --mood-bg-mid: #1b1030;
+  --mood-bg-end: #2a1b5c;
+  --mood-accent: #f2c879;
+  --mood-secondary: #e8a0a8;
+  --mood-glow: rgba(242, 200, 121, 0.28);
+  --mood-nebula: rgba(255, 95, 162, 0.14);
+
+  /* Motion easings & durations */
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-celestial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-float: cubic-bezier(0.45, 0.05, 0.55, 0.95);
+
+  --duration-fast: 240ms;
+  --duration-base: 480ms;
+  --duration-slow: 850ms;
+  --duration-cinematic: 1400ms;
+
+  /* Safe-area insets */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+
+  /* Radii */
+  --radius-pill: 9999px;
+  --radius-card: 1.5rem;
+  --radius-panel: 2rem;
+
+  /* Glow shadows */
+  --shadow-glow-gold: 0 0 28px -4px rgba(242, 200, 121, 0.42),
+    0 12px 36px -12px rgba(10, 6, 20, 0.75);
+  --shadow-glow-rose: 0 0 28px -4px rgba(232, 160, 168, 0.4),
+    0 12px 36px -12px rgba(10, 6, 20, 0.75);
+  --shadow-glow-aurora: 0 0 34px -4px rgba(255, 95, 162, 0.38),
+    0 14px 42px -12px rgba(10, 6, 20, 0.8);
+  --shadow-glass-inner: inset 0 1px 0 0 rgba(246, 227, 197, 0.18),
+    inset 0 -1px 0 0 rgba(185, 166, 255, 0.08),
+    0 24px 64px -24px rgba(5, 2, 14, 0.85);
+}
